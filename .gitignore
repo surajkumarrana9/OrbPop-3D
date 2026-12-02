@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Production build & TypeScript incremental cache
+dist/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+
+# Android packages & build artifacts
+*.apk
+*.aab
+*.ap_
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/local.properties
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
